@@ -1,0 +1,5 @@
+{
+  "name": "Clio's Compass: History Career Guide",
+  "description": "A specialized vocational guidance application for high school students interested in history. Uses AI to analyze responses and suggest career paths like Archaeology, Anthropology, Archival Science, Museology, and Digital History.",
+  "requestFramePermissions": []
+}
